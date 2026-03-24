@@ -117,3 +117,16 @@ public class Main {
         System.out.println("Ticket not found!");
     }
 }
+static void reportTickets() {
+    int newCount = 0, assigned = 0, resolved = 0;
+
+    for (Ticket t : tickets) {
+        if (t.getStatus().equalsIgnoreCase("New")) newCount++;
+        else if (t.getStatus().equalsIgnoreCase("Assigned")) assigned++;
+        else if (t.getStatus().equalsIgnoreCase("Resolved")) resolved++;
+    }
+
+    System.out.println("New: " + newCount);
+    System.out.println("Assigned: " + assigned);
+    System.out.println("Resolved: " + resolved);
+}
