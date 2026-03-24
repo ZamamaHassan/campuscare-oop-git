@@ -15,7 +15,6 @@ public class Main {
             System.out.println("2. Create Ticket");
             System.out.println("3. View Tickets");
             System.out.println("4. Update Status");
-            System.out.println("4. View Status");
             System.out.println("5. Exit");
 
             int choice = sc.nextInt();
