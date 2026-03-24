@@ -11,9 +11,6 @@ public class MaintenanceTicket extends Ticket {
 
     @Override
     public double priorityScore() {
-        if (location.toLowerCase().contains("lab")) {
-            return 9.0;
-        }
-        return 5.0;
+        return 1.0; // WRONG LOGIC (bad change)
     }
 }
